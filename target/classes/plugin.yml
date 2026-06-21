@@ -1,0 +1,6 @@
+main: com.kamemae.hunter.hunter
+version: 0.0.0-build
+name: hunter
+author: kamemae & RustixNatesHiggers
+description: 
+api-version: 1.21
